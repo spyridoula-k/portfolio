@@ -1,0 +1,115 @@
+/* Projects Specific Styles */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.container h1 {
+    font-family: var(--font-sans);
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+
+.hero {
+    background: var(--bg-alt);
+    color: var(--text-main);
+    text-align: left;
+}
+
+.hero .container {
+    height: max-content;
+    max-width: 900px;
+}
+
+.project-media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+}
+
+.container h2,
+.final-result h2 {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    margin-bottom: 2.2rem;
+}
+
+.container p,
+.final-result p {
+    font-size: 1.2rem;
+    line-height: 2.0;
+    color: var(--text-muted);
+    margin-bottom: 1.8rem;
+}
+
+.container h4,
+.final-result h4 {
+    font-family: var(--font-sans);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.container ul li {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.image-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.image-container:hover img {
+    transform: scale(1.03);
+}
+
+.purpose .container h4 {
+    margin: 1.8rem 0;
+}
+
+
+.purpose .container ul li {
+    margin-bottom: 1.8rem;
+}
+
+
+.purpose .container ul {
+    list-style: none;
+}
+
+
+.purpose .container ul li:before {
+    content: '✓';
+}
+
+.final-result {
+    max-width: 900px;
+    max-height: 900px;
+    margin: 4rem auto;
+}
+
+.final-result iframe {
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    width: 100%;
+
+}
+
+.user-research,
+.UX-Laws,
+.visualization {
+    background: var(--bg-alt);
+}
